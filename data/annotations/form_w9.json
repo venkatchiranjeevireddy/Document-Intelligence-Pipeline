@@ -1,0 +1,15 @@
+{
+  "document_category": "form",
+  "description": "IRS W-9 expected region distribution",
+  "expected_region_types": [
+    "Title",
+    "Header",
+    "Paragraph",
+    "Paragraph",
+    "Paragraph",
+    "Table",
+    "Paragraph",
+    "Footer",
+    "Footer"
+  ]
+}

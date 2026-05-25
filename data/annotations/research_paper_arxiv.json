@@ -1,0 +1,16 @@
+{
+  "document_category": "research_paper",
+  "description": "arXiv paper expected region distribution",
+  "expected_region_types": [
+    "Title",
+    "Header",
+    "Paragraph",
+    "Paragraph",
+    "Paragraph",
+    "Paragraph",
+    "Figure",
+    "Paragraph",
+    "Paragraph",
+    "Footer"
+  ]
+}

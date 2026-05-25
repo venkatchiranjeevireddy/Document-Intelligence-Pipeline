@@ -1,0 +1,13 @@
+{
+  "document_category": "invoice",
+  "description": "Coarse ground-truth region type distribution for benchmark evaluation",
+  "expected_region_types": [
+    "Header",
+    "Header",
+    "Paragraph",
+    "Paragraph",
+    "Table",
+    "Paragraph",
+    "Footer"
+  ]
+}

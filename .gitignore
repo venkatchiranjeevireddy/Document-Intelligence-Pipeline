@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data outputs
+data/outputs/*.jsonl
+data/benchmark_results.json
+
+# MLflow (keep structure, ignore large artifacts)
+mlflow_tracking/*
+!mlflow_tracking/.gitkeep
+
+# Models cache
+.cache/
+models/
+
+# IDE
+.idea/
+.vscode/

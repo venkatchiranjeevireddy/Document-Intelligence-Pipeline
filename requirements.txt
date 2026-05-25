@@ -1,0 +1,38 @@
+# Core API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# ML / Vision
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.36.0
+# Pin compatible versions for stable Docker/local runs (Python 3.10 recommended)
+paddlepaddle==2.6.2
+paddleocr==2.7.3
+opencv-python-headless>=4.6.0,<4.10.0
+numpy>=1.24.0,<2.0.0
+Pillow>=10.1.0
+pdf2image>=1.16.3
+pymupdf>=1.23.0
+
+# Experiment tracking
+mlflow>=2.9.0
+matplotlib>=3.8.0
+
+# Optional PostgreSQL storage
+psycopg2-binary>=2.9.9
+
+# PDF validation
+pypdf>=3.17.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0

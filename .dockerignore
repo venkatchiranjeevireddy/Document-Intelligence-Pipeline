@@ -1,0 +1,53 @@
+# Git & IDE
+.git
+.gitignore
+.github
+.idea
+.vscode
+*.swp
+*~
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+.venv
+venv
+env
+
+# Secrets & local env (compose injects .env at runtime)
+.env.local
+
+# Docs (not needed in runtime image)
+*.md
+!README.md
+
+# Tests (run on host via make test)
+tests/
+
+# MLflow & outputs (mounted as volumes at runtime)
+mlflow_tracking/
+data/outputs/
+data/benchmark_results.json
+
+# Large sample PDFs (downloaded by entrypoint on first run)
+data/samples/*.pdf
+
+# Build artifacts
+*.egg-info
+dist
+build
+.docker
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Makefile & compose (not copied into image)
+docker-compose*.yml
+Makefile

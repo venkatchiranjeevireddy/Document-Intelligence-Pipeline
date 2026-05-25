@@ -1,0 +1,41 @@
+{
+  "document_type": "invoice",
+  "pages": [
+    {
+      "page_number": 1,
+      "regions": [
+        {
+          "type": "Header",
+          "text": "Invoice #1234",
+          "bbox": [72.0, 48.0, 320.0, 88.0],
+          "confidence": 0.97
+        },
+        {
+          "type": "Paragraph",
+          "text": "Bill To: Acme Corp, 123 Main St",
+          "bbox": [72.0, 120.0, 400.0, 160.0],
+          "confidence": 0.94
+        },
+        {
+          "type": "Table",
+          "text": "Item Qty Price Total Widget 2 $50 $100",
+          "bbox": [72.0, 200.0, 520.0, 340.0],
+          "confidence": 0.91
+        },
+        {
+          "type": "Footer",
+          "text": "Payment due within 30 days",
+          "bbox": [72.0, 720.0, 380.0, 748.0],
+          "confidence": 0.89
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_pages": 1,
+    "processing_time_ms": 340.0,
+    "filename": "invoice_sample.pdf",
+    "ocr_blocks_count": 24,
+    "layout_regions_count": 18
+  }
+}
